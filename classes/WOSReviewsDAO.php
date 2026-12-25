@@ -140,7 +140,7 @@ class WOSReviewsDAO extends DAO {
     }
 
     /**
-     * Return a submitted book for review id for a given article and journal.
+     * Return the Web of Science review id for a given review id.
      *
      * @param $reviewId int
      * @return int|null

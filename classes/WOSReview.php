@@ -100,7 +100,7 @@ class WOSReview extends DataObject
     }
 
     /**
-     * Get the date added a review into the Web of Science
+     * Get the date a review was added to the Web of Science
      *
      * @return string
      */
@@ -110,7 +110,7 @@ class WOSReview extends DataObject
     }
 
     /**
-     * Set the date added a review into the Web of Science.
+     * Set the date a review was added to the Web of Science.
      *
      * @param $dateAdded string
      */
